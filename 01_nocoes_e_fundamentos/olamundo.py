@@ -1,7 +1,9 @@
-print("Maria Luara")
-print ("Ola Mundo")
-nome=input("qual seu nome")
-dia=input("que dia voce nasceu")
-mes=input("em que mes voce nasceu")
-ano=input("em que ano voce nasceu")
-print("f"seu nome é {nome}" voce nasceu {dia}/{mes}/{ano}")
+print("Luara")
+
+print("Olá Mundo")
+
+nome = input("Qual o seu nome? ")
+dia = input("Em que dia você nasceu? ")
+mes = input("Em que mês você nasceu? ")
+ano = input("Em que ano você nasceu? ")
+print(f"Seu nome é {nome} e você nasceu {dia}/{mes}/{ano}")

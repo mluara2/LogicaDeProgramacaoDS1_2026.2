@@ -8,3 +8,10 @@ e retorne o valor com 15% de desconto à vista aplicado.
 """
 
 # TODO: Desenvolva a expressão lambda e teste-a abaixo:
+
+calcular_desconto = lambda valor: valor * 0.85
+
+# Teste
+valor_original = 200.00
+valor_com_desconto = calcular_desconto(valor_original)
+print(f"O valor do produto com 15% de desconto á vista é: R$ {valor_com_desconto:.2f}")
