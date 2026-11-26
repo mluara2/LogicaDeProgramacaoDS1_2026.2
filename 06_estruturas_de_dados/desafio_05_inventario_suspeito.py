@@ -12,3 +12,19 @@ SUA MISSÃO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+itens = ["Microscópio", "Proveta", "Béquer", "Proveta", "Pipeta"]
+
+itens_unicos = set(itens)
+
+print("Itens únicos:", itens_unicos)
+
+estoque = {
+    "Microscópio": 10,
+    "Proveta": 5,
+    "Béquer": 8
+}
+
+print("Microscópio:",
+estoque.get("Microscópio", 0))
+print("Pipeta:", estoque.get("Pipeta", 0))
